@@ -1,4 +1,4 @@
-![](media/banner-d7ddc496d1.png)
+![](media/banner-a8b75542eb.png)
 ![](media/badges-en-ec1c57158c.png)
 
 Make the zone as hard or as forgiving as you like: sliders for hunger, thirst and stamina drain, stack sizes and weapon sway, all in one mod.
@@ -37,6 +37,7 @@ Make the zone as hard or as forgiving as you like: sliders for hunger, thirst an
 - [Dev Tools: Inspector, Lua Console and Teleport for Modders](https://steamcommunity.com/sharedfiles/filedetails/?id=3853765158)
 - [Quick Use Wheel: Food, Drinks and Meds on a Key](https://steamcommunity.com/sharedfiles/filedetails/?id=3853765178)
 - [Zone Director: Distress Signals, Hunting Packs, Storm Fronts and Guarded Stashes](https://steamcommunity.com/sharedfiles/filedetails/?id=3853765212)
+- [Ambience: Horror Sounds for Night, Storms, Bunkers and Emissions](https://steamcommunity.com/sharedfiles/filedetails/?id=3861469394)
 
 ## Source and issues
 [github.com/SkillerDankOP/misery-survival-tuning](https://github.com/SkillerDankOP/misery-survival-tuning)
