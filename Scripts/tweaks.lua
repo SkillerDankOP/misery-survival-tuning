@@ -1,10 +1,6 @@
 local Tweaks = {}
 
-local function valid(object)
-    if object == nil then return false end
-    local ok, result = pcall(function() return object:IsValid() end)
-    return ok and result == true
-end
+local valid = Hub.ui.valid
 
 local function try(fn)
     local ok, result = pcall(fn)

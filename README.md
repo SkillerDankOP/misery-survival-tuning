@@ -1,5 +1,5 @@
-![](media/banner-a8b75542eb.png)
-![](media/badges-en-ec1c57158c.png)
+![](media/banner-0c72946bf3.png)
+![](media/badges-en-08b0ac3268.png)
 
 Make the zone as hard or as forgiving as you like: sliders for hunger, thirst and stamina drain, stack sizes and weapon sway, all in one mod.
 
