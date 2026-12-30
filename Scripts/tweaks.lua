@@ -87,7 +87,6 @@ function Tweaks.readNeeds(player)
     return read
 end
 
--- WHY: originals come from the rows on first sight; restoreAll on unload puts them back, so a reload reads them unchanged.
 local stackOriginals = {}
 
 function Tweaks.stacks(factor)
